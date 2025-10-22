@@ -1,0 +1,993 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=League+Spartan:wght@600;700;800&display=swap');
+
+/* ===== Root Variables ===== */
+:root{
+  --bg:        #FFFFFF;
+  --card-bg:   #F3F4F6;
+  --dark-gray: #111827;
+  --deep-blue: #1E3A8A;
+  --max-w:     1100px;
+  --muted:     #6B7280;
+  --orange:    #F97316;
+  --red:       #EF4444;
+  --sky-blue:  #3B82F6;
+  --teal:      #14B8A6;
+  --text:      #111827;
+}
+
+/* ===== Base / Reset ===== */
+  *{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+
+  a{
+    color:inherit;
+    text-decoration:none;
+  }
+
+  body{
+    background:var(--bg);
+    color:var(--text);
+    display:flex;
+    flex-direction:column;
+    font-family:'Poppins',sans-serif;
+    line-height:1.6;
+    min-height:100vh;
+  }
+
+  img{
+    display:block;
+    max-width:100%;
+  }
+
+  /* ===== Header ===== */
+  .btn-appointment{
+    background:var(--orange);
+    border-radius:6px;
+    color:#fff;
+    font-weight:600;
+    padding:10px 18px;
+  }
+
+  .btn-appointment:hover{
+    background:#ea580c;
+  }
+
+  header{
+    align-items:center;
+    background:var(--deep-blue);
+    color:#fff;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    padding:16px 32px;
+  }
+
+  .logo{
+    font-family:'League Spartan',sans-serif;
+    font-size:26px;
+    font-weight:800;
+  }
+
+  nav a{
+    color:#fff;
+    font-size:16px;
+    font-weight:500;
+    padding:6px;
+  }
+
+  nav a:hover,nav a.active{
+    color:var(--sky-blue);
+  }
+
+  nav ul{
+    align-items:center;
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    list-style:none;
+  }
+
+  /* ===== Hero Section ===== */
+  .hero{
+    align-items:center;
+    background:linear-gradient(135deg,var(--deep-blue),var(--sky-blue));
+    color:#fff;
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:space-between;
+    padding:80px 40px;
+  }
+
+  .hero h1{
+    font-family:'League Spartan',sans-serif;
+    font-size:70px;
+    font-weight:800;
+    margin-bottom:18px;
+  }
+
+  .hero p{
+    font-size:18px;
+    margin-bottom:24px;
+  }
+
+  .hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+
+  .hero-buttons a{
+    border-radius:8px;
+    font-weight:600;
+    padding:12px 22px;
+  }
+
+  .hero-img{
+    border-radius:10px;
+  }
+
+  .hero-text{
+    max-width:55%;
+  }
+
+  .learn{
+    border:2px solid #fff;
+    color:#fff;
+  }
+
+  .learn:hover{
+    background:#fff;
+    color:var(--deep-blue);
+  }
+
+  .schedule{
+    background:var(--orange);
+    color:#fff;
+  }
+
+  /* ===== Services (General) ===== */
+  .services-section{
+    background:var(--card-bg);
+    padding:70px 20px;
+    text-align:center;
+  }
+
+  .services-section a{
+    background:var(--deep-blue);
+    border-radius:8px;
+    color:#fff;
+    font-weight:600;
+    padding:12px 22px;
+  }
+
+  .services-section a:hover{
+    background:var(--sky-blue);
+  }
+
+  .services-section h2{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:8px;
+  }
+
+  .services-section p{
+    color:var(--muted);
+    font-size:18px;
+    margin-bottom:22px;
+  }
+
+  /* ===== Services Page (Detailed cards) ===== */
+  .service-cards{
+    display:grid;
+    gap:22px;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    max-width:var(--max-w);
+    margin:24px auto 64px;
+    padding:0 20px;
+  }
+
+  .service-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(17,24,39,0.06);
+    padding:26px;
+    text-align:center;
+    transition: transform 0.22s, box-shadow 0.22s;
+  }
+
+  .service-card a{
+    color:var(--sky-blue);
+    font-weight:600;
+  }
+
+  .service-card a:hover{
+    color:var(--deep-blue);
+  }
+
+  .service-card h3{
+    font-size:20px;
+    margin-bottom:8px;
+  }
+
+  .service-card:hover{
+    box-shadow:0 10px 30px rgba(17,24,39,0.09);
+    transform:translateY(-6px);
+  }
+
+  .service-card p{
+    color:#374151;
+    margin-bottom:12px;
+  }
+
+  .service-icon img{
+    height:64px;
+    margin-bottom:14px;
+    width:64px;
+  }
+
+  .services-hero{
+    background:linear-gradient(90deg,var(--deep-blue),var(--sky-blue));
+    color:#fff;
+    padding:64px 20px;
+    text-align:center;
+  }
+
+  .services-hero h2{
+    color:#fff;
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:8px;
+  }
+
+  .services-hero p{
+    color:rgba(255,255,255,0.9);
+    font-size:18px;
+    margin-bottom:18px;
+  }
+
+  /* ===== About Page ===== */
+  .about-hero{
+    background:linear-gradient(90deg,var(--deep-blue),#2563EB);
+    color:#fff;
+    padding:70px 20px;
+    text-align:center;
+  }
+
+  .about-hero h2{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:12px;
+  }
+
+  .about-hero p{
+    font-size:18px;
+    margin-bottom:18px;
+  }
+
+  .about-section{
+    display:grid;
+    gap:24px;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    margin:48px auto;
+    max-width:var(--max-w);
+    padding:0 20px 48px;
+  }
+
+  .about-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(17,24,39,0.06);
+    padding:26px;
+    text-align:center;
+  }
+
+  .about-card h3{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+
+  .about-card p{
+    color:#374151;
+    font-size:16px;
+    margin-bottom:12px;
+  }
+
+  .about-card ul{
+    color:var(--deep-blue);
+    font-weight:600;
+    list-style:none;
+    padding:0;
+  }
+
+  .about-card ul li{
+    margin:8px 0;
+  }
+
+  .about-icon{
+    height:64px;
+    margin:8px auto 12px;
+    width:64px;
+  }
+
+  .btn-outline{
+    border:2px solid #fff;
+    border-radius:8px;
+    color:#fff;
+    font-weight:600;
+    padding:10px 20px;
+  }
+
+  .btn-outline:hover{
+    background:#fff;
+    color:var(--deep-blue);
+  }
+
+  .btn-primary{
+    background:var(--deep-blue);
+    border-radius:8px;
+    color:#fff;
+    font-weight:600;
+    padding:10px 20px;
+  }
+
+  .hero-buttons{
+    display:flex;
+    gap:12px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  /* ===== Core Values / About extras ===== */
+  .core-values{
+    background:var(--card-bg);
+    padding:64px 20px;
+    text-align:center;
+  }
+
+  .core-values h2{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:8px;
+  }
+
+  .core-values p{
+    color:var(--muted);
+    font-size:18px;
+    margin-bottom:28px;
+  }
+
+  .values-container{
+    display:grid;
+    gap:20px;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    margin:0 auto;
+    max-width:var(--max-w);
+  }
+
+  .value-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(17,24,39,0.06);
+    padding:24px;
+  }
+
+  .value-card h3{
+    font-size:20px;
+    margin-bottom:8px;
+  }
+
+  .value-card img{
+    height:60px;
+    margin-bottom:12px;
+    width:60px;
+  }
+
+  .value-card p{
+    color:#374151;
+    font-size:15px;
+  }
+
+  /* ===== Appointment Page ===== */
+  .appointment-hero{
+    background:linear-gradient(90deg,var(--deep-blue),var(--sky-blue));
+    color:#fff;
+    padding:64px 20px;
+    text-align:center;
+  }
+
+  .appointment-hero h2{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+
+  .appointment-hero p{
+    color:rgba(255,255,255,0.9);
+    font-size:18px;
+  }
+
+  .appointment-form .form-group{
+    margin-bottom:22px;
+  }
+
+  .appointment-form label{
+    color:var(--text);
+    display:block;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+  }
+
+  .appointment-form input,
+  .appointment-form select,
+  .appointment-form textarea{
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-family:'Poppins',sans-serif;
+    font-size:16px;
+    padding:14px 16px;
+    width:100%;
+  }
+
+  .appointment-form textarea{
+    min-height:120px;
+    resize:vertical;
+  }
+
+  .appointment-form-section{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(17,24,39,0.08);
+    margin:40px auto 80px;
+    max-width:900px;
+    padding:50px;
+  }
+
+  .submit-btn{
+    background:var(--orange);
+    border:none;
+    border-radius:8px;
+    color:#fff;
+    cursor:pointer;
+    font-size:17px;
+    font-weight:600;
+    padding:14px 0;
+    text-align:center;
+    width:100%;
+  }
+
+  .submit-btn:hover{
+    background:#ea580c;
+  }
+
+  /* ===== Call To Action (CTA) ===== */
+  .cta-section{
+    background:#f9fafb;
+    padding:60px 20px;
+    text-align:center;
+  }
+
+  .cta-section h2{
+    color:var(--text);
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+
+  .cta-section p{
+    color:#374151;
+    font-size:16px;
+    margin-bottom:25px;
+  }
+
+  .cta-buttons{
+    align-items:center;
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+  }
+
+  .cta-section .btn-appointment{
+    background:var(--orange);
+    border-radius:8px;
+    color:#fff;
+    font-weight:600;
+    padding:12px 28px;
+    text-decoration:none;
+    transition:background 0.3s;
+  }
+
+  .cta-section .btn-appointment:hover{
+    background:#ea580c;
+  }
+
+  .cta-section .btn-outline{
+    background:transparent;
+    border:2px solid var(--orange);
+    border-radius:8px;
+    color:var(--orange);
+    font-weight:600;
+    padding:10px 26px;
+    text-decoration:none;
+    transition:all 0.3s;
+  }
+
+  .cta-section .btn-outline:hover{
+    background:var(--orange);
+    color:#fff;
+  }
+
+  /* ===== Footer ===== */
+  footer{
+    background:var(--dark-gray);
+    color:#fff;
+    padding:28px 20px;
+    text-align:center;
+  }
+
+  .footer-bottom{
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    color:#9ca3af;
+    font-size:14px;
+  }
+
+  /* ===== Responsive (General) ===== */
+  @media(max-width:800px){
+    .appointment-form-section{
+      padding:24px;
+    }
+    .hero{
+      padding:50px 20px;
+    }
+    .hero h1{
+      font-size:48px;
+      text-align:center;
+    }
+    .hero-image{
+      width:100%;
+    }
+    .hero-text{
+      max-width:100%;
+      text-align:center;
+    }
+    nav ul{
+      gap:12px;
+    }
+  }
+
+  @media(max-width:520px){
+    .about-section,
+    .service-cards,
+    .values-container{
+      grid-template-columns:1fr;
+    }
+    .btn-appointment{
+      text-align:center;
+      width:100%;
+    }
+    .hero h1{
+      font-size:32px;
+    }
+    .hero p{
+      font-size:16px;
+    }
+    nav ul{
+      align-items:center;
+      flex-direction:column;
+    }
+  }
+
+  /* ===== Outline Buttons (Frames, Lenses, Accessories) ===== */
+  .btn-outline{
+    background:transparent;
+    border:2px solid var(--deep-blue);
+    border-radius:8px;
+    color:var(--deep-blue);
+    font-weight:600;
+    padding:10px 26px;
+    text-decoration:none;
+    transition:all 0.3s;
+  }
+
+  .btn-outline:hover{
+    background:var(--deep-blue);
+    color:#fff;
+  }
+
+  /* ===== Contact Page ===== */
+  .contact-hero{
+    background:linear-gradient(to right,#2563eb,#3b82f6);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+  }
+
+  .contact-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+    padding:40px 20px;
+  }
+
+  .contact-card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    padding:30px;
+    text-align:center;
+    width:300px;
+  }
+
+  .contact-card .icon{
+    border:2px solid #e5e7eb;
+    border-radius:50%;
+    height:50px;
+    margin-bottom:15px;
+    padding:10px;
+    width:50px;
+  }
+
+  .contact-form{
+    background:#f9fafb;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    justify-content:center;
+    padding:50px 20px;
+  }
+
+  form{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    max-width:400px;
+    min-width:300px;
+  }
+
+  form input, form textarea{
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:15px;
+    margin-top:8px;
+    padding:12px;
+  }
+
+  form label{
+    font-weight:bold;
+    margin-top:15px;
+  }
+
+  .btn-send{
+    background:#f97316;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:20px;
+    padding:14px;
+  }
+
+  .btn-send:hover{
+    background:#ea580c;
+  }
+
+  .map-section{
+    text-align:center;
+  }
+
+  .map-section .map-img{
+    background:#e5e7eb;
+    border-radius:10px;
+    height:200px;
+    margin-bottom:10px;
+    width:300px;
+  }
+
+  .btn-map{
+    background:#1e3a8a;
+    border-radius:8px;
+    color:white;
+    display:inline-block;
+    padding:10px 20px;
+    text-decoration:none;
+  }
+
+  .btn-map:hover{
+    background:#2563eb;
+  }
+
+  /* ===== Schedule Exam Page ===== */
+  .exam-hero{
+    background:linear-gradient(to right,#1E3A8A,#3B82F6);
+    color:#fff;
+    padding:60px 20px;
+    text-align:center;
+  }
+
+  .exam-hero h1{
+    font-size:2.5rem;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+
+  .exam-hero p{
+    font-size:1.1rem;
+    margin:0 auto 20px;
+    max-width:700px;
+  }
+
+  .exam-hero-img{
+    background:#dbeafe;
+    border-radius:12px;
+    height:200px;
+    margin-top:20px;
+    object-fit:cover;
+    width:250px;
+  }
+
+  .exam-form-section{
+    background:#f9fafb;
+    padding:60px 20px;
+    text-align:center;
+  }
+
+  .exam-form-section h2{
+    color:#1E3A8A;
+    font-size:2rem;
+    margin-bottom:10px;
+  }
+
+  .exam-form-section p{
+    color:#555;
+    margin-bottom:30px;
+  }
+
+  .exam-form-section form{
+    background:#fff;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    margin:0 auto;
+    max-width:600px;
+    padding:30px;
+    border-radius:12px;
+  }
+
+  .exam-form-section label{
+    color:#1E3A8A;
+    display:block;
+    font-weight:600;
+    margin-top:15px;
+    text-align:left;
+  }
+
+  .exam-form-section input,
+  .exam-form-section textarea{
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:1rem;
+    margin-top:5px;
+    padding:12px;
+    width:100%;
+  }
+
+  .exam-form-section textarea{
+    height:120px;
+    resize:none;
+  }
+
+  .btn-send{
+    background:#F97316;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    margin-top:20px;
+    padding:12px 24px;
+    transition:0.3s;
+    width:100%;
+  }
+
+  .btn-send:hover{
+    background:#ea580c;
+  }
+
+  .exam-info{
+    padding:60px 20px;
+    text-align:center;
+  }
+
+  .exam-info h2{
+    color:#1E3A8A;
+    font-size:2rem;
+    margin-bottom:40px;
+  }
+
+  .exam-info-cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+  }
+
+  .info-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    padding:25px;
+    text-align:center;
+    width:300px;
+  }
+
+  .info-card img.icon{
+    background:#dbeafe;
+    border-radius:50%;
+    height:60px;
+    margin-bottom:15px;
+    width:60px;
+  }
+
+  .info-card h3{
+    color:#1E3A8A;
+    font-size:1.2rem;
+    margin-bottom:10px;
+  }
+
+  .info-card p{
+    color:#555;
+    font-size:0.95rem;
+  }
+
+  @media (max-width: 768px){
+    .exam-form-section form{
+      padding:20px;
+    }
+
+    .exam-hero h1{
+      font-size:2rem;
+    }
+
+    .exam-info-cards{
+      align-items:center;
+      flex-direction:column;
+    }
+  }
+
+  /* ===== Layout: Footer (stay at bottom for short pages) ===== */
+  html, body{
+    height:100%;
+  }
+
+  body{
+    display:flex;
+    flex-direction:column;
+  }
+
+  main{
+    flex:1;
+  }
+
+  /* ===== Cart Pages ===== */
+  .cart-center{
+    align-items:center;
+    background:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:50px 20px;
+    text-align:center;
+  }
+
+  .cart-center img{
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    height:auto;
+    margin-bottom:20px;
+    width:300px;
+  }
+
+  .cart-price{
+    color:var(--orange);
+    font-weight:700;
+  }
+
+  /* ===== Products Page (Full Images Only Here) ===== */
+  body.products-page .service-cards img{
+    background:none;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    height:auto;
+    margin-bottom:15px;
+    object-fit:contain;
+    width:100%;
+  }
+
+  /* ===== Products Page Layout (Equal Card Height, Price & Button Alignment) ===== */
+  body.products-page .service-cards{
+    display:grid;
+    gap:24px;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    justify-content:center;
+  }
+
+  body.products-page .service-card{
+    align-items:stretch;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(17,24,39,0.06);
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    padding:26px;
+    text-align:center;
+    transition: transform 0.22s, box-shadow 0.22s;
+  }
+
+  body.products-page .service-card .service-icon img{
+    align-self:stretch;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    height:auto;
+    margin-bottom:15px;
+    object-fit:contain;
+    width:100%;
+  }
+
+  body.products-page .service-card a{
+    align-self:center;
+    margin-top:auto;
+  }
+
+  body.products-page .service-card h3{
+    font-size:20px;
+    margin-bottom:6px;
+  }
+
+  body.products-page .service-card:hover{
+    box-shadow:0 10px 30px rgba(17,24,39,0.09);
+    transform:translateY(-6px);
+  }
+
+  body.products-page .service-card p{
+    color:#374151;
+    margin-bottom:12px;
+  }
+
+  body.products-page .service-card .price{
+    color:var(--orange);
+    font-weight:700;
+    margin-bottom:14px;
+    margin-top:auto;
+  }
+
+  /* ===== Center icons in Services Page & others ===== */
+  .service-icon{
+    align-items:center;
+    display:flex;
+    justify-content:center;
+  }
+
+  .service-icon img{
+    display:block;
+    margin:0 auto 14px; /* centers image + keeps bottom spacing */
+  }
+
+  .value-card img{
+    display:block;
+    margin:0 auto 12px;
+  }
+
+  .contact-card .icon{
+    display:block;
+    margin:0 auto 15px;
+  }
+

@@ -1,0 +1,256 @@
+@media (min-width:360px) and (max-width:430px) {
+  /* Base adjustments */
+  body {
+    font-size: 16px;
+  }
+
+  header {
+    padding: 12px 14px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 28px 16px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* Mobile hamburger menu styles */
+  header { position: relative; }
+  /* Make the burger icon a simple 3 thick lines with transparent background */
+  .burger {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  gap: 6px;
+  width: 44px;
+    height: 44px;
+    padding: 8px;
+    margin-left: 12px;
+  background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1101;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .burger span {
+    display: block;
+    height: 3.5px;
+    width: 20px;
+    border-radius: 3px;
+    background: var(--text, #111827);
+    transition: transform 200ms cubic-bezier(.2,.9,.2,1), opacity 160ms ease;
+    transform-origin: center;
+    margin: 0;
+  }
+
+  nav { display: none; }
+
+  .nav-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2,6,23,0.6);
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+
+  header.nav-open .nav-backdrop {
+    opacity: 1;
+  }
+
+  header.nav-open nav {
+    display: block;
+    position: fixed;
+    top: 64px;
+    right: 0;
+    height: calc(100vh - 64px);
+    width: 84%;
+    max-width: 360px;
+    background: linear-gradient(180deg, var(--deep-blue, #1E3A8A), rgba(26,42,87,0.95));
+    box-shadow: -10px 20px 36px rgba(2,6,23,0.18);
+    padding: 16px 14px;
+    transform: translateX(0%);
+    z-index: 1001;
+    overflow-y: auto;
+    border-top-left-radius: 14px;
+    border-bottom-left-radius: 14px;
+    border-left: 1px solid rgba(255,255,255,0.04);
+  }
+
+  /* overlay link color is set per-panel (light on dark) below */
+  header.nav-open nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  /* Larger, tappable nav items inside the overlay (light text on deep background) */
+  header.nav-open nav ul li a {
+    display: block;
+    padding: 12px 10px;
+    font-size: 17px;
+    color: #F8FAFC;
+    text-decoration: none;
+    border-radius: 8px;
+    opacity: 0.98;
+  }
+
+  header.nav-open nav ul li + li { margin-top: 4px; }
+
+  header.nav-open nav ul li a:hover,
+  header.nav-open nav ul li a:focus {
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    text-decoration: none;
+  }
+
+  header.nav-open nav ul li a.active {
+    background: rgba(255,255,255,0.06);
+    color: var(--orange, #F97316);
+    font-weight: 700;
+  }
+
+  header.nav-open nav .btn-appointment {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 14px;
+    margin-top: 14px;
+    background: linear-gradient(90deg, #FF7A2D, var(--orange, #F97316));
+    color: #0B1220 !important;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(249,115,22,0.16);
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  header.nav-open nav::before {
+    content: '';
+    display: block;
+    height: 12px;
+    width: 100%;
+  }
+
+  /* Burger open animation */
+  header.nav-open .burger span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  header.nav-open .burger span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  header.nav-open .burger span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  /* Focus / active states for accessibility */
+  .burger:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+  }
+
+  .burger:active span {
+    transform: scale(0.98);
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  /* Make header appointment smaller on home page for phone */
+  body.home .btn-appointment {
+    font-size: 13px;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  /* Small appointment button for home on mobile */
+  .home-appointment {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    margin-bottom: 6px;
+  }
+
+  .btn-appointment-small {
+    font-size: 14px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+
+  .hero-img {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .hero-buttons{ 
+    justify-content: center;
+  }
+
+  /* Services / Cards */
+  .service-cards, .about-section, .values-container {
+    grid-template-columns: 1fr;
+    padding: 0 12px;
+    gap: 16px;
+  }
+
+  .service-card, .about-card, .value-card {
+    padding: 18px;
+  }
+
+  /* Appointment form */
+  .appointment-form-section, .exam-form-section {
+    padding: 20px;
+  }
+
+  /* CTA */
+  .cta-section { padding: 28px 12px; }
+
+  /* Footer */
+  footer { padding: 18px 12px; }
+
+  /* Contact */
+  .contact-form{ padding: 20px 12px; gap: 18px }
+  .contact-card{ width: 100%; }
+
+  /* Cart center */
+  .cart-center{ padding: 28px 12px }
+  .cart-center img{ width: 260px }
+
+  /* Buttons and inputs */
+  .btn-appointment, .btn-send, .btn-map, .btn-outline, .schedule, .learn {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  form input, form textarea, .appointment-form input, .appointment-form textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  /* Small tweaks for products page */
+  body.products-page .service-cards { gap: 16px }
+}

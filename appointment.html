@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule Exam | ElmerLense Vision</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-tablet.css" media="(min-width:768px) and (max-width:1024px)">
+
+  <link rel="stylesheet" href="style-iphone.css" media="(min-width:360px) and (max-width:430px)">
+
+  <style>
+    /* ✅ Center the exam hero image */
+    .exam-hero-img {
+      display: block;
+      margin: 20px auto;
+      width: 250px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="elmerlense.html" class="logo">ElmerLense Vision</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav>
+      <ul>
+        <li><a href="elmerlense.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+  </header>
+
+  <section class="exam-hero">
+    <h1>Schedule Your Eye Exam</h1>
+    <p>Book a comprehensive eye exam with our trusted professionals to ensure clear and healthy vision.</p>
+    <img src="images/eyeexam.jpg" alt="Exam Hero Image" class="exam-hero-img">
+  </section>
+
+  <section class="exam-info">
+    <h2>Why Regular Eye Exams Matter</h2>
+    <div class="exam-info-cards">
+      <div class="info-card">
+        <img src="images/detection.png" alt="Eye Health Icon" class="icon">
+        <h3>Early Detection</h3>
+        <p>Identify eye conditions early before they become serious.</p>
+      </div>
+      <div class="info-card">
+        <img src="images/vision.png" alt="Clear Vision Icon" class="icon">
+        <h3>Updated Vision</h3>
+        <p>Ensure your prescription lenses are up to date for clearer sight.</p>
+      </div>
+      <div class="info-card">
+        <img src="images/comf.png" alt="Comfort Icon" class="icon">
+        <h3>Eye Comfort</h3>
+        <p>Prevent eye strain and headaches caused by poor vision.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="exam-form-section">
+    <h2>Book Your Appointment</h2>
+    <p>Please fill out the form below to schedule your eye exam.</p>
+
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="message">Additional Notes</label>
+      <textarea id="message" name="message" placeholder="Any specific concerns?"></textarea>
+
+      <button type="submit" class="btn-send">Send Request</button>
+    </form>
+  </section>
+
+  <footer>
+    © ElmerLense Vision | 2025
+  </footer>
+
+  <script src="menu.js" defer></script>
+</body>
+</html>

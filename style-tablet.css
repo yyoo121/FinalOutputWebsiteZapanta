@@ -1,0 +1,112 @@
+
+
+@media (min-width:768px) and (max-width:1024px) {
+  /* Header tweaks */
+  header {
+    padding: 18px 28px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  nav ul {
+    gap: 14px;
+  }
+
+  /* Hero adjustments */
+  .hero {
+    padding: 64px 30px;
+    gap: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-text {
+    max-width: 60%;
+    order: 1;
+  }
+
+  .hero-img {
+    max-width: 40%;
+    order: 2;
+    align-self: center;
+  }
+
+  /* Services / Cards grid */
+  .service-cards {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    padding: 0 16px;
+  }
+
+  .about-section, .values-container {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+
+  /* Appointment form */
+  .appointment-form-section {
+    padding: 36px;
+    max-width: 820px;
+  }
+
+  /* CTA */
+  .cta-section {
+    padding: 48px 18px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 24px 18px;
+  }
+
+  /* Contact layout */
+  .contact-form {
+    padding: 36px 18px;
+    gap: 28px;
+  }
+
+  .contact-card {
+    width: 280px;
+  }
+
+  /* Exam page / forms */
+  .exam-hero {
+    padding: 48px 18px;
+  }
+
+  .exam-form-section {
+    padding: 40px;
+  }
+
+  .exam-info-cards {
+    gap: 22px;
+  }
+
+  /* Cart center */
+  .cart-center {
+    padding: 36px 18px;
+  }
+
+  .cart-center img {
+    width: 280px;
+  }
+
+  /* Products grid */
+  body.products-page .service-cards {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  /* Buttons spacing */
+  .hero-buttons a, .cta-buttons a {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
